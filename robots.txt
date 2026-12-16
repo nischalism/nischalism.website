@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nischalism.com.np/sitemap.xml
