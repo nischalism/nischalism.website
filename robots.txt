@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nischalshrestha0.com.np/sitemap.xml
